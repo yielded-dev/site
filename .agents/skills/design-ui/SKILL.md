@@ -10,18 +10,21 @@ metadata:
 
 # Design web UI
 
-Follow the brief and the product's design language. Implement a requested change; keep a review to findings unless implementation is also requested.
+Follow the brief and the product's design language. Implement requested changes; keep reviews read-only unless asked to implement.
 
-Read only what the task needs:
+Read only the references the task needs:
 
 - Control behavior, focus, feedback, and content states: [components](references/components.md).
 - Typography, hierarchy, depth, or Apple-inspired materials: [appearance](references/appearance.md).
-- Requested design alternatives or a visual comparison picker: [exploration](references/exploration.md).
-- Requested library selection: [libraries](references/libraries.md).
+- Design alternatives or a visual comparison picker: [exploration](references/exploration.md).
+- Library selection: [libraries](references/libraries.md).
 - Theme switching, persistence, first paint, or hydration: [themes](references/themes.md).
 
-Use the existing tokens and adequate dependencies. Library selection and multiple prototypes are optional workflows, not prerequisites to polishing a component. For detailed motion work, use `animate` when available, or consult the installed animation library and [Emil's motion guidance](https://emilkowal.ski/ui/you-dont-need-animations).
+## Working rules
 
-Judge the changed interaction in context with realistic content, keyboard input, and relevant viewport sizes. Preserve deliberate product choices and report what could not be verified.
+- Reuse existing tokens and adequate dependencies; library selection and multi-prototype exploration are optional, not prerequisites for component polish.
+- For detailed motion work, use `animate` when available, or consult the installed animation library and [Emil's motion guidance](https://emilkowal.ski/ui/you-dont-need-animations).
+- Verify interactions in context with realistic content, keyboard input, and relevant viewports.
+- Preserve deliberate product choices and report anything left unverified.
 
 Attribution is in [NOTICE](NOTICE); terms are in [LICENSE](LICENSE).
