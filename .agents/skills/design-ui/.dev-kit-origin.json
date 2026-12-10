@@ -2,11 +2,11 @@
   "version": 1,
   "selector": "design-ui",
   "name": "design-ui",
-  "baseDigest": "sha256:cccedfa38a9ad20f40f39041d54015552e225eac02d07359116f1bc62810676c",
+  "baseDigest": "sha256:2fcd65629f584af03bf5c2dd69c804477fd415a00aa9cc6066db9c4fb06efcbd",
   "source": {
     "type": "git",
     "source": "dan-skills",
     "repository": "https://github.com/danieljvdm/skills.git",
-    "resolved": "848a8a859f4d4b5d18a59be535c64e586d2808ce"
+    "resolved": "afcea4132ca52386590e4701573d413788fac73b"
   }
 }

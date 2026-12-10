@@ -1,27 +1,23 @@
 # Explore UI alternatives
 
-Build distinct responses to the requested brief. Keep the exploration separate from production integration until the user chooses or delegates the choice.
+Build distinct responses to the brief and keep exploration separate from production until the user chooses or delegates the choice.
 
 ## Alternatives
 
-Identify the component's job, surrounding UI, existing tokens, and important interaction states. Choose a small set of directions that differ in layout, density, hierarchy, or interaction. Three is a useful starting point, not a quota. Name the distinction so the user knows what each alternative explores.
-
-Build in an isolated route or page when there is a project, or in a standalone artifact when appropriate. Make relevant interactions work with realistic content. Use the same surrounding context to make comparison meaningful.
-
-Run the alternatives and check the interactions and console. Capture useful evidence when tools permit. Present the picker with a short explanation of each direction's tradeoff. Leave the selection to the user unless they have already asked you to choose.
+1. Map the component's job, surrounding UI, existing tokens, and key interaction states.
+2. Pick a small set of directions differing in layout, density, hierarchy, or interaction (three is a useful starting point, not a quota) and name what each direction explores.
+3. Build in an isolated route or page inside the project (or a standalone artifact when there is no project), using working interactions, realistic content, and identical surrounding context.
+4. Run every alternative, check interactions and console output, and capture visual evidence when tools allow.
+5. Present the picker with short tradeoffs for each direction; leave selection to the user unless they asked you to choose.
 
 ## Comparison control
 
-Use a compact, accessible selector that stays clear of the work. Render one alternative at full size unless side-by-side comparison better serves the request. Make the active selection explicit to sighted and assistive users.
-
-Provide buttons and optionally number or arrow shortcuts. Ignore shortcuts while the user edits an input or holds a modifier. Keep the selector usable by keyboard, show focus, and give each alternative a descriptive name.
-
-Preserve selection across reload when useful, for example with a validated URL parameter. Invalid or missing selections fall back to a valid alternative. Switch promptly; avoid adding a transition that obscures the differences.
-
-Add replay only for motion that needs it. Define whether changing alternatives resets their interaction state; use a keyed remount when reset is intended. Adapt appearance to the project and ensure the picker never covers the behavior being evaluated.
+- **Layout and accessibility**: Keep the selector compact, keyboard-accessible, and clear of the UI under review. Render one alternative at full size unless side-by-side comparison better fits the brief, and expose the active state to sighted and assistive users.
+- **Controls and shortcuts**: Provide buttons with descriptive labels and visible focus, plus optional number or arrow shortcuts. Ignore shortcuts while editing an input or holding a modifier.
+- **State and switching**: Persist selection across reloads with a validated URL parameter when helpful, falling back to a valid option on missing or invalid values. Switch immediately without transitions that obscure differences.
+- **Replay and reset**: Add replay only for motion that needs it. Decide whether switching resets interaction state (use a keyed remount when reset is intended), match the project's look, and never cover the behavior under evaluation.
 
 ## Promote a selection
 
-Integrate the selected design using the repository's existing component, state, and style ownership. Preserve the chosen behavior and verify it in the real destination. The prototype may have simplified data or lifecycle handling that needs the application's established implementation.
-
-Remove temporary alternatives and the picker after integration unless the user wants them retained. For another exploration round, keep useful infrastructure and vary the chosen direction according to the new brief.
+- Integrate the chosen design using the repository's component, state, and style ownership. Replace simplified prototype data or lifecycle handling with production equivalents and verify in the real destination.
+- Remove temporary alternatives and the picker after integration unless the user asks to keep them. For another round, retain useful scaffolding and vary the chosen direction per the new brief.

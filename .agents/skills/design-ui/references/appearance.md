@@ -1,12 +1,10 @@
 # Hierarchy and typography
 
-Use depth and translucency to explain layering, such as a sheet over content. Keep text contrast and boundaries legible over changing backgrounds. Prefer a solid surface when blur adds cost or weakens readability. Respect relevant contrast and transparency preferences where the platform exposes them.
+- **Depth and translucency**: Signal layering (such as a sheet over content) with depth and translucency while keeping text contrast and surface edges legible over changing backgrounds. Use a solid surface when blur adds cost or hurts readability, and respect platform contrast and transparency preferences.
+- **Typography**: Set size, weight, line height, and tracking as one system. Check optical sizing support before manually compensating at display sizes. Tighter tracking suits many headings and neutral tracking suits most body text; verify against the actual font and content instead of enforcing one value or banning uniform tracking across a working scale.
+- **Grouping and conventions**: Group elements with spacing and alignment before adding borders. Preserve familiar control placement and platform conventions, and test small windows, long labels, and larger text.
 
-Choose type size, weight, line height, and tracking as a system. Check the font's optical sizing support before manually compensating at display sizes. Headings may benefit from tighter tracking; body text often needs a neutral setting. Inspect the actual font and content instead of prescribing one value or banning consistent tracking across a working type scale.
-
-Use spacing and alignment to communicate groups before adding decorative borders. Preserve familiar control locations and interaction conventions for the target platform. Test small windows, long labels, and larger text when these affect the design.
-
-References:
+## References
 
 - [Apple typography guidance](https://developer.apple.com/design/human-interface-guidelines/typography)
 - [Apple materials guidance](https://developer.apple.com/design/human-interface-guidelines/materials)
